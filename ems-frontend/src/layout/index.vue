@@ -45,7 +45,6 @@
           <el-menu-item index="/role">角色管理</el-menu-item>
         </el-sub-menu>
       </el-menu>
-    </el-menu>
     </el-aside>
     <el-container>
       <el-header class="layout-header">
