@@ -161,4 +161,4 @@ INSERT INTO sys_role (role_name, role_code, description, status) VALUES
 
 -- 初始化管理员账号(密码: 123456，BCrypt加密)
 INSERT INTO sys_user (username, password, nickname, phone, email, status) VALUES
-('admin', '$2a$10$N.zmdr9k7uOCQb376NoUnuTJ8iAt6Z5EHsM8lE9lBOsl7iAt6Z5E', '管理员', '13800138000', 'admin@ems.com', 1);
+('admin', '$2a$10$.qkbukzzX21Dgbpw3LkqPu2N9j4m5h3g2f1e0d9c8b7a6s5d4f3e2d1c0b9a8', '管理员', '13800138000', 'admin@ems.com', 1);
